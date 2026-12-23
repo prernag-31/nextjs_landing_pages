@@ -225,3 +225,8 @@ T-129/T-130/T-131 packaging checkpoint: code/tests complete locally; additional 
 | Reference | Task | Status | Owner | Evidence / dependencies |
 | --- | --- | --- | --- | --- |
 | T-133 | Publish current dedicated Next.js source and CI to nextjs_landing_pages | Published to prernag-31/initial-nextjs-platform; remote CI/main merge pending | Prerna Gyanchandani (prernag-31) | Latest local source includes the seven-file ID/retry/brochure patch. README explains structure, commands, private-file exclusions and guides kept in Git but excluded from future AWS packages. No AWS deployment, provider writes, OTP/DB/mapping/key changes. Local operational notes and archives excluded. 103 backend and 26 frontend tests plus production build passed; candidate-source/PDF credential scan found no matches. Guides marked export-ignore; public page assets retained. Initial app commit 4ef69ed, authored by Prerna Gyanchandani; existing remote README history preserved. No AWS activation. |
+
+
+| Reference | Task | Status | Owner | Evidence / dependencies |
+| --- | --- | --- | --- | --- |
+| T-134 | Keep PostgreSQL CI permission checks on one restricted session | Fixed locally; PostgreSQL 18.3 remote rerun pending | Prerna Gyanchandani (prernag-31) | CI run 51255521788 passed backend/frontend but PostgreSQL assertion at line 115 failed. Pool.query discards a connection after expected SQL errors, losing SET ROLE. Test fixture now uses a dedicated pg.Client and asserts restricted-role persistence after rejection. Production code, SQL grants/schema, keys, OTP and LSQ mappings unchanged; no provider writes or AWS deployment. |

@@ -50,8 +50,10 @@ async function fixture() {
   const admin=new pg.Pool({connectionString:url.href,max:1});
   const name='bvdu_test_'+randomUUID().replaceAll('-','');
   await admin.query('create database '+name);url.pathname='/'+name;
-  const pool=new pg.Pool({connectionString:url.href,max:1});
-  const db={query:(s,a)=>pool.query(s,a),exec:s=>pool.query(s),close:async()=>{await pool.end();await admin.query('drop database '+name);await admin.end();}};
+  // SET ROLE must survive expected SQL errors. Pool.query releases a client with
+  // the error and replaces its session, silently restoring the admin login.
+  const client=new pg.Client({connectionString:url.href});await client.connect();
+  const db={query:(s,a)=>client.query(s,a),exec:s=>client.query(s),close:async()=>{await client.end();await admin.query('drop database '+name);await admin.end();}};
   try {
    await db.exec("do $$ begin if not exists(select 1 from pg_roles where rolname='landingpage_app_role') then create role landingpage_app_role nologin;end if;if not exists(select 1 from pg_roles where rolname='bvdu_app') then create role bvdu_app login inherit;end if;if not exists(select 1 from pg_roles where rolname='untrusted') then create role untrusted login;end if;end;$$; grant landingpage_app_role to bvdu_app;");
    await db.exec('create schema landingpage');const schema=await readFile(new URL('../postgres/01_schema.sql',import.meta.url),'utf8');await db.exec(schema);await db.exec(await readFile(new URL('../postgres/00_dba_role.sql',import.meta.url),'utf8'));await db.exec('set role bvdu_app');
@@ -112,6 +114,7 @@ test('fresh schema, runtime RLS, OTP/idempotency, profile and referral checkpoin
   assert.equal(reporting.rows.length,1);
   await assert.rejects(store.begin({...input,p_request:randomUUID(),p_campaign:'mba-otp'}),/STORAGE_UNAVAILABLE/);
   await db.exec('reset role; set role untrusted');await assert.rejects(db.query('select * from landingpage.form_submissions'),/permission denied/);
+  assert.equal((await db.query('select current_user as role')).rows[0].role,'untrusted','Expected SQL errors must not replace the restricted test session');
   await assert.rejects(db.query("select landingpage.landingpage_rate_limit('test',1)"),/permission denied/);
   await db.exec('reset role');
   await assert.rejects(store.ready(),/STORAGE_SCHEMA_REQUIRED/);
