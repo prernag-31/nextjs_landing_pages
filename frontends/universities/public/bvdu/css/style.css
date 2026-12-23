@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+html {
+  scroll-behavior: smooth;
+}
+
+.iti{
+  width: 100%;
+}
+
+.Noto_Serif {
+  font-family: "Noto Serif", serif;
+}
+
+@font-face {
+  font-family: "Noto Serif", serif;
+  src: url("../fonts/Noto_Serif/NotoSerif-VariableFont_wdth\,wght.ttf");
+}
+
+.Nunito_Sans {
+  font-family: "Nunito Sans", sans-serif;
+}
+
+@font-face {
+  font-family: "Nunito Sans", sans-serif;
+  src: url("../fonts/Nunito_Sans/NunitoSans-VariableFont_YTLC\,opsz\,wdth\,wght.ttf");
+}
+
+
+
+.circleshadow:hover {
+  box-shadow: 1px 1px 16px 7px #ff6b35;
+  border: 7px solid #ff6b35;
+  cursor: pointer;
+  transition: 0.5s ease;
+  transition-duration: 0.2s;
+}
+.circleshadow1 {
+  box-shadow: 1px 1px 18px 5px #ff6b35;
+  border: 1px solid #ff6b35;
+  cursor: pointer;
+  transition: 0.5s ease;
+  transition-duration: 0.2s;
+}
+
+
+#applyForm.hidden {
+    display: none !important;
+}
+
+#otp-form.hidden {
+    display: none !important;
+}
+/* Banner and cloned popup share centered text with room for the close control. */
+.bvdu-apply-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 78px;
+  padding: 16px 44px;
+}
+.bvdu-apply-heading > p { margin: 0; line-height: 1.25; text-align: center; }
+#closeBannerFormPopup {
+  top: 22px; right: 20px; width: 32px; height: 32px;
+  display: grid; place-items: center;
+}
+@media (max-width: 479px) {
+  .bvdu-apply-heading { min-height: 68px; padding-inline: 36px; }
+  .bvdu-apply-heading > p { font-size: 20px; }
+  #closeBannerFormPopup { top: 18px; right: 16px; }
+}
+
+/* FAQ layout only: keep question interactions and brochure handling unchanged. */
+.bvdu-faq .responsive-faq { align-items: start; }
+.bvdu-faq-aside, .bvdu-faq-questions { min-width: 0; }
+.bvdu-faq .bvdu-faq-mobile-title { display: none; }
+.bvdu-faq .bvdu-faq-card { gap: 28px; padding: 24px 20px; }
+.bvdu-faq-card h3 { margin-bottom: 10px; line-height: 1.35; }
+.bvdu-faq-card p { line-height: 1.6; }
+.bvdu-faq-card > div:last-child > div { display: flex; justify-content: center; }
+.bvdu-faq-card a {
+  display: inline-flex; align-items: center; justify-content: center;
+  max-width: 100%; padding: 12px 20px; text-align: center;
+  line-height: 1.4; white-space: normal;
+}
+@media (max-width: 1023px) {
+  .bvdu-faq .responsive-faq { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .bvdu-faq .bvdu-faq-desktop-title { display: none; }
+  .bvdu-faq .bvdu-faq-mobile-title { display: block; order: -1; margin: 0; text-align: center; }
+  .bvdu-faq-mobile-title h2 { font-size: clamp(24px, 6vw, 32px); line-height: 1.25; }
+  .bvdu-faq .bvdu-faq-aside { order: 1; }
+  .bvdu-faq .bvdu-faq-questions { order: 0; }
+  .bvdu-faq-card h3 { font-size: 22px; }
+}
+@media (max-width: 639px) {
+  .bvdu-faq-card a { width: auto; font-size: 18px; }
+}

@@ -1,0 +1,348 @@
+.mba-followups {
+  max-width: 1280px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(340px, 1fr);
+  align-items: start;
+  gap: 24px;
+  margin: 32px auto;
+  padding: 24px;
+  font-family: inherit;
+  color: inherit;
+}
+.mba-followups > .mba-referral {
+  margin-top: 0;
+  min-width: 0;
+}
+.mba-profile-card {
+  min-width: 0;
+}
+.mba-profile-timer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+  padding: 12px 16px;
+  border: 1px solid #ded8dc;
+  border-radius: 12px;
+  background: #fff;
+}
+.mba-profile-timer strong {
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  min-height: 48px;
+  border: 3px solid var(--followup-accent);
+  border-radius: 50%;
+  font-size: 1rem;
+  color: #202936;
+}
+.mba-profile-timer span {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #344151;
+}
+@media (max-width: 900px) {
+  .mba-followups {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.mba-followups h2 {
+  font-size: 1.4rem;
+  margin: 24px 0 12px;
+}
+.mba-followups fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.mba-followups label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.mba-followups input:not([type="checkbox"]),
+.mba-followups select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  background: #fff;
+  color: #222;
+}
+.mba-followups button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--followup-accent, #b60649);
+  color: white;
+  min-height: 44px;
+}
+.mba-followups fieldset:disabled {
+  opacity: 1;
+}
+.mba-followups .mba-followup-consent {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 8px;
+  grid-column: 1/-1;
+}
+.mba-followups input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.mba-followups [role="status"] {
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .mba-followups fieldset {
+    grid-template-columns: 1fr;
+  }
+  .mba-followups {
+    padding: 16px;
+  }
+}
+.mba-followups > form > fieldset {
+  display: block;
+}
+.mba-profile-form > fieldset {
+  display: block;
+}
+.mba-profile-card {
+  background: #fff;
+  color: #202936;
+  border: 1px solid #ded8dc;
+  border-top: 4px solid var(--followup-accent);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 3px 14px #18203008;
+}
+.mba-profile-card h2 {
+  margin: 0 0 12px;
+  line-height: 1.35;
+}
+.mba-profile-status {
+  background: #f8f5f7;
+  background: color-mix(in srgb, var(--followup-accent) 5%, white);
+  border-left: 3px solid var(--followup-accent);
+  padding: 12px 14px;
+  border-radius: 6px;
+  color: #343c48;
+}
+.mba-profile-card legend {
+  color: #273444;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.mba-profile-card .opt span {
+  background: #fff;
+  color: #344151;
+}
+.mba-profile-card fieldset:disabled .opt span {
+  background: #f6f7f8;
+  border-color: #b9c0c9;
+  color: #4b5563;
+  cursor: not-allowed;
+}
+.mba-profile-card button {
+  margin-top: 16px;
+  min-width: 144px;
+  font-weight: 600;
+}
+.mba-profile-card fieldset:disabled button {
+  background: #715563;
+  cursor: not-allowed;
+}
+@media (max-width: 640px) {
+  .mba-profile-card {
+    padding: 18px;
+  }
+  .mba-profile-card button {
+    width: 100%;
+  }
+}
+.mba-followups .options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 16px;
+}
+.mba-followups .opt {
+  display: inline-flex;
+  position: relative;
+}
+.mba-followups .opt input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.mba-followups .opt span {
+  padding: 8px 12px;
+  border: 1px solid #bbb;
+  border-radius: 999px;
+}
+.mba-followups .opt input:checked + span {
+  background: var(--followup-accent);
+  color: #fff;
+}
+.mba-followups .opt input:focus-visible + span {
+  outline: 2px solid #222;
+  outline-offset: 3px;
+}
+.mba-referral {
+  margin-top: 24px;
+  padding: 24px;
+  background: #111831;
+  color: #fff;
+  border-radius: 12px;
+}
+.mba-referral h2 {
+  color: inherit;
+}
+.mba-referral .refer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.mba-referral .pill,
+.mba-referral .earn {
+  background: var(--followup-accent);
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.mba-referral .intro {
+  margin: 12px 0;
+  font-size: 0.9rem;
+}
+.mba-referral form {
+  padding: 16px;
+  border-radius: 12px;
+  background: #fff;
+  color: #111831;
+}
+.mba-referral fieldset {
+  display: block !important;
+  border: 0;
+  padding: 0;
+}
+.mba-referral label {
+  margin-bottom: 12px;
+}
+.mba-referral .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.mba-referral .phone {
+  display: flex;
+  align-items: center;
+}
+.mba-referral .cc {
+  padding: 8px;
+  border: 1px solid #aaa;
+}
+.mba-referral .consent {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: flex-start;
+}
+.mba-referral .btn {
+  width: 100%;
+}
+.referral-steps {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  padding: 12px 0;
+  gap: 24px;
+}
+.referral-steps li {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+}
+.referral-steps li span {
+  display: grid;
+  place-items: center;
+  border-radius: 100%;
+  background: var(--followup-accent, #f95d1d);
+  color: white;
+  width: 24px;
+  height: 24px;
+}
+@media (max-width: 480px) {
+  .mba-referral .row {
+    grid-template-columns: 1fr;
+  }
+}
+.mba-referral .card {
+  padding: 16px;
+  border-radius: 12px;
+  background: white;
+  color: #111831;
+}
+.mba-referral form {
+  padding: 0;
+}
+.mba-referral .grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.mba-referral .field label {
+  display: block;
+  margin-bottom: 6px;
+}
+.mba-referral .refer-done {
+  text-align: center;
+}
+.mba-referral .refer-done h3 {
+  color: inherit;
+}
+.refer .card > form > fieldset > .grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (max-width: 480px) {
+  .mba-referral .grid,
+  .refer .card > form > fieldset > .grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Shared status styling only; workflow timing remains server controlled. */
+.profile-timer-badge {
+  display: inline-flex; align-items: center; gap: 10px; max-width: 100%;
+  padding: 8px 14px 8px 9px; margin: 8px 0 14px; box-sizing: border-box;
+  background: #fff; color: #102040; border: 1px solid #ffdfd2;
+  border-radius: 999px; box-shadow: 0 5px 12px #ff602016;
+}
+.profile-timer-badge .profile-timer-ring {
+  display: grid; place-items: center; flex: 0 0 40px; width: 40px; height: 40px;
+  border-radius: 50%; background: conic-gradient(var(--followup-accent, #ff6025) var(--timer-progress), #f4e8e1 0);
+}
+.profile-timer-badge .profile-timer-ring b {
+  display: grid; place-items: center; width: 32px; height: 32px;
+  border-radius: 50%; background: #fff; color: #102040; font: 700 11px/1 system-ui;
+}
+.profile-timer-badge .profile-timer-copy { display: grid; gap: 3px; min-width: 0; }
+.profile-timer-badge .profile-timer-copy strong { font-size: 12px; line-height: 1.3; color: inherit; }
+.profile-timer-badge .profile-timer-copy small { font-size: 10px; line-height: 1.4; color: #697386; }
+.profile-timer-badge.is-expired { color: #ee344b; border-color: #ffc0c7; box-shadow: 0 5px 12px #ee344b16; }
+.profile-timer-badge.is-expired .profile-timer-ring { background: #ff344c; animation: profile-timer-alert 450ms ease-out 1; }
+.profile-timer-badge.is-expired .profile-timer-ring b { background: transparent; color: #fff; font-size: 20px; }
+.profile-timer-badge.is-saved { color: #00746d; border-color: #bce4d9; }
+.profile-timer-badge.is-saved .profile-timer-ring { background: #00746d; }
+.profile-timer-badge.is-saved .profile-timer-ring b { color: #00746d; }
+.profile-save-success { color: #00746d; font-size: 12px; }
+.profile-save-success p { color: inherit !important; }
+@keyframes profile-timer-alert { from { transform: scale(.85); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .profile-timer-badge.is-expired .profile-timer-ring { animation: none; } }
+.profile-save-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }

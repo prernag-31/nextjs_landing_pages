@@ -1,0 +1,88 @@
+{
+  "index": {
+    "route": "/",
+    "sections": [
+      {
+        "key": "site-header",
+        "file": "landing/site-header.html"
+      },
+      {
+        "key": "mobile-cta",
+        "file": "landing/mobile-cta.html"
+      },
+      {
+        "key": "hero",
+        "file": "landing/hero.html"
+      },
+      {
+        "key": "overview",
+        "file": "landing/overview.html"
+      },
+      {
+        "key": "highlights",
+        "file": "landing/highlights.html"
+      },
+      {
+        "key": "careers",
+        "file": "landing/careers.html"
+      },
+      {
+        "key": "curriculum",
+        "file": "landing/curriculum.html"
+      },
+      {
+        "key": "pedagogy",
+        "file": "landing/pedagogy.html"
+      },
+      {
+        "key": "eligibility",
+        "file": "landing/eligibility.html"
+      },
+      {
+        "key": "certification",
+        "file": "landing/certification.html"
+      },
+      {
+        "key": "faculty",
+        "file": "landing/faculty.html"
+      },
+      {
+        "key": "faq",
+        "file": "landing/faq.html"
+      },
+      {
+        "key": "enquiry-banner",
+        "file": "landing/enquiry-banner.html"
+      },
+      {
+        "key": "seo-footer",
+        "file": "landing/seo-footer.html"
+      },
+      {
+        "key": "promotion-dialog",
+        "file": "landing/promotion-dialog.html"
+      },
+      {
+        "key": "promotion-form",
+        "file": "landing/promotion-form.html"
+      },
+      {
+        "key": "admission-dialog",
+        "file": "landing/admission-dialog.html"
+      }
+    ]
+  },
+  "thankyou": {
+    "route": "/thankyou",
+    "sections": [
+      {
+        "key": "site-header",
+        "file": "thankyou/site-header.html"
+      },
+      {
+        "key": "confirmation",
+        "file": "thankyou/confirmation.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+* text=auto eol=lf
+*.pdf -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text
+*.gif -text
+*.woff -text
+*.woff2 -text
+*.ttf -text
+*.ico -text
+
+# Documentation stays in Git, outside git-archive runtime bundles.
+/docs export-ignore
+/.github export-ignore
+/tools export-ignore
+*.md export-ignore
+*.pdf export-ignore
+/backend/tests export-ignore
+/frontends/universities/tests export-ignore
+/local-smoke.mjs export-ignore
+/MANUAL_DEPLOYMENT_FILES.md export-ignore
+/PATCH_FILES.txt export-ignore
+/frontends/universities/public/** -export-ignore

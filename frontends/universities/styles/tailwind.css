@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Clip the source's decorative full-viewport gradient at the viewport edge.
+   This avoids scrollbar-width overflow without creating a scroll container
+   or changing the original background, typography, cards or child scrolling. */
+body:has(.w-screen.-z-10.bg-gradient-to-l) {
+  overflow-x: clip;
+}

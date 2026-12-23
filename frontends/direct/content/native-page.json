@@ -1,0 +1,788 @@
+{
+  "landing": {
+    "site-header": {
+      "variant": "landing",
+      "images": {
+        "img_src": "./images/logo.png",
+        "img_alt": "Amrita Logo"
+      },
+      "copy": {
+        "download_brochure": "\r\n                    Download Brochure\r\n                    "
+      }
+    },
+    "hero": {
+      "variant": "hero",
+      "copy": {
+        "online_mba": "Online MBA\r\n                        ",
+        "online_master_of_business_administration_by": "Online Master of Business Administration by",
+        "amrita_vishwa_vidyapeetham": "\r\n                            Amrita Vishwa Vidyapeetham\r\n                        ",
+        "easy_emi_options_available": "\r\n                            Easy EMI Options Available\r\n                        ",
+        "100_placement_assistance": "\r\n                            100% Placement Assistance\r\n                        ",
+        "24_7_learner_support": "\r\n                            24/7 Learner Support\r\n                        ",
+        "download_brochure": "Download Brochure",
+        "get_information_about_program_and_admissions": "\r\n                            Get information about program and admissions\r\n                        ",
+        "thank_you_for_your_interest": "Thank You for Your Interest",
+        "thank_you_for_getting_in_touch": "Thank you for getting in touch with us.",
+        "your_enquiry_has_been_sent_to": "Your enquiry has been sent to one of our expert academic\r\n                            counsellors.",
+        "you_can_expect_them_to_contact": "You can expect them to contact you at the soonest. Have a great\r\n                            day!"
+      },
+      "images": {
+        "img_src": "./images/logo-1.jpg",
+        "img_alt": "Logo 1",
+        "img_src_2": "./images/logo-2.jpg",
+        "img_alt_2": "Logo 2",
+        "img_src_3": "./images/logo-3.jpg",
+        "img_alt_3": "Logo 3",
+        "img_src_4": "./images/logo-4.png",
+        "img_alt_4": "Logo 4"
+      },
+      "backgrounds": {
+        "mobile": "/images/Mobilebanneramrita.png",
+        "desktop": "/images/banner-image.jpg"
+      }
+    },
+    "highlights": {
+      "variant": "highlights",
+      "copy": {
+        "programme_highlights": "\r\n                Programme Highlights\r\n            ",
+        "seven_future_ready_specialisations": "Seven Future Ready Specialisations",
+        "world_class_faculty": "World-Class Faculty",
+        "learning_support_from_industry_experts": "Learning Support from Industry Experts",
+        "case_study_approach_in_problem_solving": "Case Study Approach in Problem-Solving",
+        "job_relevant_industry_certifications": "Job Relevant Industry Certifications",
+        "360_placement_assistance": "360° Placement Assistance",
+        "dedicated_course_mentors": "Dedicated Course Mentors",
+        "download_brochure": "\r\n                    Download Brochure\r\n                    "
+      }
+    },
+    "careers": {
+      "variant": "careers",
+      "copy": {
+        "career_prospects": "\r\n                Career Prospects\r\n            ",
+        "product_manager": "\r\n                                Product Manager\r\n                            ",
+        "relationship_manager": "\r\n                                Relationship Manager\r\n                            ",
+        "engineering_manager": "\r\n                                Engineering Manager\r\n                            ",
+        "team_manager": "\r\n                                Team Manager\r\n                            ",
+        "startup_founder_ceo": "\r\n                                Startup Founder / CEO\r\n                            ",
+        "territory_manager": "\r\n                                Territory Manager\r\n                            ",
+        "sales_manager": "\r\n                                Sales Manager\r\n                            ",
+        "business_analyst": "\r\n                                Business Analyst\r\n                            ",
+        "support_executives": "\r\n                                Support Executives\r\n                            ",
+        "download_brochure": "\r\n                    Download Brochure\r\n                    "
+      },
+      "images": {
+        "img_src": "./images/Product Manager.png",
+        "img_alt": "icon",
+        "img_src_2": "./images/Relationship Manager.png",
+        "img_alt_2": "icon",
+        "img_src_3": "./images/Engineering manager.png",
+        "img_alt_3": "icon",
+        "img_src_4": "./images/Team manager.png",
+        "img_alt_4": "icon",
+        "img_src_5": "./images/Startup.png",
+        "img_alt_5": "icon",
+        "img_src_6": "./images/territory manager.png",
+        "img_alt_6": "icon",
+        "img_src_7": "./images/sales manager.png",
+        "img_alt_7": "icon",
+        "img_src_8": "./images/business analyst.png",
+        "img_alt_8": "icon",
+        "img_src_9": "./images/support executive.png",
+        "img_alt_9": "icon"
+      }
+    },
+    "pedagogy": {
+      "variant": "pedagogy",
+      "copy": {
+        "industry_led_pedagogy": "\r\n                Industry-led Pedagogy\r\n            ",
+        "discussion_forums": "Discussion Forums",
+        "quizzes_assignments": "Quizzes & Assignments",
+        "mentorship_from_industry_leaders": "Mentorship From Industry Leaders",
+        "online_practical_virtual_labs": "Online Practical Virtual Labs",
+        "industry_ready_training": "Industry Ready Training",
+        "download_brochure": "\r\n                    Download Brochure\r\n                    "
+      }
+    },
+    "faculty": {
+      "variant": "faculty",
+      "copy": {
+        "learn_from_the_best": "Learn from the Best\r\n            ",
+        "prof_nava_subramaniam": "\r\n                        Prof. Nava Subramaniam",
+        "school_of_business_coimbatore_qualification_ph_d": "\r\n                        School of Business, Coimbatore Qualification: Ph.D\r\n                    ",
+        "dr_manoj_p": "\r\n                        Dr. Manoj P",
+        "dean_school_of_business_bengaluru_qualification": "\r\n                        Dean, School of Business, Bengaluru Qualification: MBA, BE, MS, Ph.D\r\n                    ",
+        "prof_rajiv_prasad": "\r\n                        Prof. Rajiv Prasad\r\n                    ",
+        "principal_school_of_business_kochi_qualification": "\r\n                        Principal, School of Business Kochi Qualification: PGDRM, MBA, BA, Ph.D\r\n                    ",
+        "dr_viswanathan_p_k": "\r\n                        Dr. Viswanathan P.K.\r\n                    ",
+        "principal_school_of_business_amritapuri_qualification": "\r\n                        Principal, School of Business, Amritapuri Qualification: Ph.D\r\n                    ",
+        "the_above_list_of_faculty_is": "*The above list of faculty is partial",
+        "download_brochure": "\r\n                    Download Brochure\r\n                    "
+      },
+      "images": {
+        "img_src": "./images/nava.jpg",
+        "img_src_2": "./images/manoj.png",
+        "img_src_3": "./images/rajiv.jpg",
+        "img_src_4": "./images/debjit.jpg"
+      }
+    },
+    "seo-footer": {
+      "variant": "seo-footer",
+      "copy": {
+        "amrita_online_amrita_vishwa_vidyapeetham": "\r\n\r\n                Amrita Online || Amrita Vishwa Vidyapeetham Course Admissions || Amrita Vishwa Vidyapeetham || Amrita\r\n                University || Amrita Online MBA || Amrita School of Business Fees || Amrita College in Coimbatore ||\r\n                Amrita College Kochi || Amrita University Bangalore || Amrita Vishwa Vidyapeetham Kochi || Amrita MBA ||\r\n                Amrita College Chennai || Amrita Online MBA Fees || Amrita Vishwa Vidyapeetham Fees || Amrita Online ||\r\n                Amrita Online Online || Amrita Vishwa Vidyapeetham Online MBA || Amrita Vishwa Vidyapeetham MBA Fees ||\r\n                Amrita School of Business Kochi || Amrita University Online MBA || Amrita University Courses and Fees ||\r\n                https://www.amrita.edu || Amrita Online Degree || Amrita University Kerala || Amrita Vishwa Vidyapeetham\r\n                MBA Admission || Amrita MBA Fees || Amrita Institute Kollam || Amrita University Kochi || Amrita Vishwa\r\n                Vidyapeetham Bengaluru || Amrita MBA Bangalore || Amrita University Fees Structure || Amrita University\r\n                Application || Amrita Vishwa Vidyapeetham Mysore || Amrita Online University || Online MBA Amrita ||\r\n                Amrita University MBA || Amrita Vishwa Vidyapeetham Kollam || Amrita College Kollam || Amrita University\r\n                in Chennai || Online MBA in Amrita || Online MBA in Amrita University || MBA in Amrita University ||\r\n                Online MBA Fee in Amrita || Online MBA in Amrita Online || Online MBA in AHEAD || Best Online MBA in\r\n                Bangalore || Online MBA in Hyderabad || Online MBA in Kochi || Online MBA in Chennai || Online MBA in\r\n                Andhra Pradesh || Online MBA in Karnataka || Online MBA in Tamil Nadu || Online MBA in Telangana\r\n\r\n                University of madras mba ||\r\n                Top rated online mba ||\r\n                Top online mba university ||\r\n                Top online mba colleges india ||\r\n                Part time mba ||\r\n                online mba with placement support ||\r\n                Online mba program ||\r\n                Online mba program ||\r\n                online mba in operations management ||\r\n                Online mba in hospital administration ||\r\n                online mba in finance ||\r\n                online mba course ||\r\n                Online mba cost ||\r\n                Online mba amrita ||\r\n                Online mba admission 2027 ||\r\n                Online mba acca ||\r\n                Online mba ||\r\n                Online learning ||\r\n                Online hr masters degree programs ||\r\n                mba_in_general_management_ ||\r\n                mba_in_artificial_intelligence_ ||\r\n                Mba online learning ||\r\n                Mba online application ||\r\n                Mba in marketing and finance ||\r\n                Mba in hr and finance ||\r\n                Mba degree online ||\r\n                Mba courses online ||\r\n                Mba courses distance education ||\r\n                Mba admission application form ||\r\n                Mba accounting and finance ||\r\n                Masters in digital marketing course ||\r\n                Masters degree business administration ||\r\n                Distance mba colleges india ||\r\n                Distance learning mba ||\r\n                career growth mba ||\r\n                Business analytics online ||\r\n                Amrutha vishwavidyalaya ||\r\n                Amritha vishwavidya ||\r\n                apply online mba ||\r\n                Best online mba india ||\r\n                Amritha vidya peetham ||\r\n                Amritaedu ||\r\n                Amrita vishwa vidyapeetham online mba ||\r\n                Amrita vishwa vidyapeetham mba ||\r\n                Amrita vishwa college ||\r\n                Amrita university online mba ||\r\n                Amrita university mba admission ||\r\n                Amrita university kollam ||\r\n                Amrita university kochi ||\r\n                Amrita university coimbatore ||\r\n                Amrita university bangalore ||\r\n                Amrita university ||\r\n                Amrita school of business kochi ||\r\n                amrita online mba placement ||\r\n                Amrita online mba ||\r\n                Amrita online ||\r\n                amrita mba online ||\r\n                Amrita mba kochi ||\r\n                Amrita mba coimbatore ||\r\n                Amrita deemed university ||\r\n                Amrita college mba fees ||\r\n                Amrita college in bangalore ||\r\n                Amrita college chennai ||\r\n                amrita ahead online mba ||\r\n                Amrita ahead online ||\r\n                Amrita ahead mba ||\r\n                affordable online mba india ||\r\n                Admission amrita ||\r\n                Acca accredited mba ||\r\n\r\n            "
+      }
+    },
+    "admission-dialog": {
+      "variant": "admission-dialog",
+      "images": {
+        "popup_jaro_logo_src": "./images/jaro-logo.webp",
+        "popup_jaro_logo_alt": "Jaro Education"
+      },
+      "copy": {
+        "growwithjaro": "#GrowWithJaro",
+        "scholarship_of_up_to_15_000": "\r\n                        Scholarship of up to ₹15,000",
+        "take_a_short_test_qualify_get": "Take a short test. Qualify. Get up to\r\n                        ₹15,000 back.",
+        "apply_by": "Apply by ",
+        "20th_october_2026": "20th\r\n                            October 2026",
+        "take_the_test": "\r\n                        Take the Test\r\n                    ",
+        "scholarship_paid_as_cashback_by_jaro": "Scholarship paid as cashback by Jaro\r\n                        Education to eligible new learners. Not offered by the university.",
+        "t_c_apply": "*T&C Apply",
+        "get_the_admission_details": "Get the Admission\r\n                                Details",
+        "complete_the_form_to_explore_your": "Complete the form to explore\r\n                                your program and scholarship details.",
+        "thank_you_for_getting_in_touch": "Thank you for getting in touch with us.\r\n                    ",
+        "your_enquiry_has_been_sent_to": "Your enquiry has been sent to one of our expert academic\r\n                        counsellors.",
+        "you_can_expect_them_to_contact": "You can expect them to contact you at the soonest. Have a\r\n                        great day!"
+      }
+    },
+    "promotion-form": {
+      "variant": "promotion-form",
+      "copy": {
+        "text": "✕",
+        "amrita_vishwa_vidyapeetham_online_mba": "Amrita Vishwa Vidyapeetham Online MBA",
+        "festive_season_limited_seats": "Festive season · Limited seats",
+        "upgrade_your_online_mba": "Upgrade your Online MBA",
+        "with_a_certification_by": "With a certification by",
+        "iit_madras_pravartak": "IIT Madras Pravartak",
+        "ai_for_business_productivity": "AI for Business Productivity"
+      }
+    },
+    "promotion-dialog": {
+      "variant": "promotion-dialog",
+      "copy": {
+        "text": "✕",
+        "amrita_vishwa_vidyapeetham_online_mba": "Amrita Vishwa Vidyapeetham Online MBA",
+        "festive_season_limited_seats": "Festive season · Limited seats",
+        "certification_by": "Certification by",
+        "iit_madras_pravartak": "IIT Madras Pravartak",
+        "ai_for_business_productivity": "AI for Business Productivity",
+        "an_ordinary_online_mba_won_t_cut": "An ordinary Online MBA won’t cut it anymore. ",
+        "upgrade_yours": "Upgrade yours.",
+        "still_settling_for_one_credential_get": "Still settling for one credential? Get two.",
+        "for_learners_selected_this_festive_season": "\r\n                        For learners selected this festive season.\r\n                    ",
+        "amrita_vishwa_online_mba": "Amrita Vishwa Online MBA",
+        "text_2": "+",
+        "ai_for_business_productivity_2": "AI for Business Productivity",
+        "iit_madras_pravartak_2": "IIT Madras Pravartak",
+        "add_the_iit_madras_pravartak_name": "Add the IIT Madras Pravartak name to your CV, alongside your Online MBA",
+        "reserved_for_selected_learners_of_the": "Reserved for selected learners of the 2027 batch",
+        "upgrade_my_mba": "\r\n                        Upgrade my MBA\r\n                        ",
+        "i_don_t_want_to_upgrade_myself": "I don’t want to upgrade myself",
+        "this_iit_madras_certification_is_independently": "This IIT Madras Certification is independently offered by Jaro Education",
+        "t_c_apply": "*T&C Apply"
+      }
+    },
+    "faq": {
+      "attributes": {
+        "id": "faq-section",
+        "className": "container md:max-w-[1280px] w-[90%] md:w-[80%] px-5 mx-auto py-10"
+      },
+      "heading": {
+        "attributes": {
+          "className": "section-heading  text-[1.2rem] md:text-[1.8rem] mb-6 text-center font-[700] text-[#575757]"
+        },
+        "text": "\r\n            Frequently Asked Questions"
+      },
+      "wrapper": {
+        "className": "wrapper max-w-[800px] mx-auto"
+      },
+      "items": [
+        {
+          "id": "1",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "1"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "1. What is the duration of the Online MBA program at Amrita\r\n                        Online?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-1"
+          },
+          "panel": {
+            "id": "faq-content-1",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out",
+            "style": {
+              "maxHeight": "0px"
+            }
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "The Online MBA program is designed to be completed in a minimum of two years, divided into\r\n                            four semesters. However, students have the flexibility to extend the program up to a maximum\r\n                            of four years to accommodate personal and professional commitments.",
+              "items": null
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "2"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "2. What are the eligibility criteria for admission into the\r\n                        Amrita Online MBA program?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-2"
+          },
+          "panel": {
+            "id": "faq-content-2",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "Applicants must have completed a bachelor's degree (minimum 3 years) with at least 50% marks.\r\n                            Candidates should have passed 10+2 and can apply during their final undergraduate year,\r\n                            provided they submit their latest semester results. While work experience is not mandatory,\r\n                            it is considered an added advantage during the admission process.",
+              "items": null
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "3"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "3. What specializations are offered in the Amrita Online MBA\r\n                        program?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-3"
+          },
+          "panel": {
+            "id": "faq-content-3",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": " Amrita Online offers the following specializations:",
+              "items": null
+            },
+            {
+              "tag": "ul",
+              "attributes": {
+                "className": "list-disc list-inside mt-2 space-y-1 ml-[25px]"
+              },
+              "text": null,
+              "items": [
+                "Artificial Intelligence",
+                "International Finance & Accounting",
+                "General Management",
+                "Marketing",
+                "Finance",
+                "Operations",
+                "Human Resources"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "4"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "4. What is the fee structure for the Amrita Online MBA\r\n                        program?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-4"
+          },
+          "panel": {
+            "id": "faq-content-4",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "The program fee for the Online MBA is ₹1,70,000.",
+              "items": null
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "5"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "5. Is the Amrita Online MBA degree recognized\r\n                        internationally?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-5"
+          },
+          "panel": {
+            "id": "faq-content-5",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "Yes, the Online MBA degree from Amrita Vishwa Vidyapeetham is recognized in the USA and\r\n                            Canada, enhancing its global credibility.",
+              "items": null
+            }
+          ]
+        },
+        {
+          "id": "6",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "6"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "6. What is the teaching methodology employed in the Amrita\r\n                        Online MBA program?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-6"
+          },
+          "panel": {
+            "id": "faq-content-6",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "The program utilizes a case study approach to develop problem-solving capabilities. It\r\n                            includes learning support from industry experts and mentorship to provide practical\r\n                            exposure.",
+              "items": null
+            }
+          ]
+        },
+        {
+          "id": "7",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "7"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "7. Who are the faculty members for the Amrita Online MBA\r\n                        program?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-7"
+          },
+          "panel": {
+            "id": "faq-content-7",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "This MBA program boasts world-class faculty members from Amrita Vishwa Vidyapeetham, which is\r\n                            ranked among the top universities in India.",
+              "items": null
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "8"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "8. What kind of placement support is provided to Amrita Online\r\n                        MBA graduates?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-8"
+          },
+          "panel": {
+            "id": "faq-content-8",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "Graduates receive 360-degree placement assistance, including career counseling, resume\r\n                            building, interview preparation, and access to a network of industry partners to enhance job\r\n                            prospects across various sectors.",
+              "items": null
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "9"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "9. Are there opportunities for international exposure during the\r\n                        program?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-9"
+          },
+          "panel": {
+            "id": "faq-content-9",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "Yes, the program offers opportunities to study abroad in the USA or Europe, providing global\r\n                            exposure and a broader perspective on business management.",
+              "items": null
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "card": {
+            "className": "border rounded-xl p-3 border-gray-300 mb-3"
+          },
+          "button": {
+            "className": "w-full flex justify-between items-center py-2 text-left text-gray-800 hover:text-gray-600 transition-colors",
+            "data-faq-accordion": "10"
+          },
+          "label": {
+            "attributes": {
+              "className": "text-base font-medium"
+            },
+            "text": "10. How does the program accommodate working\r\n                        professionals?"
+          },
+          "icon": {
+            "className": "w-[30px]",
+            "id": "faq-icon-10"
+          },
+          "panel": {
+            "id": "faq-content-10",
+            "className": "max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          },
+          "inner": {
+            "className": "pb-5 text-gray-600"
+          },
+          "answer": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "text": "The Online MBA program is designed with flexibility in mind, allowing working professionals\r\n                            to balance their studies with work commitments. The curriculum is delivered online with\r\n                            interactive sessions, and recorded lectures are available for later viewing.",
+              "items": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "thankyou": {
+    "site-header": {
+      "variant": "thankyou",
+      "images": {
+        "img_src": "./images/logo.png",
+        "img_alt": "Amrita Logo"
+      }
+    }
+  },
+  "forms": {
+    "main-form": {
+      "variant": "main-form",
+      "fields": {
+        "csrf_token_value": "__CSRF__",
+        "first_name_placeholder": "Enter Your first name",
+        "last_name_placeholder": "Enter Your last name",
+        "email_placeholder": "Email ID",
+        "mobile_placeholder": "Mobile Number",
+        "university_value": "Amrita Vishwa Vidyapeetham",
+        "program_value": "MBA(General Management)",
+        "utm_source_value": "__QUERY_utm_source__",
+        "utm_medium_value": "__QUERY_utm_medium__",
+        "utm_content_value": "__QUERY_utm_content__",
+        "utm_id_value": "__QUERY_utm_id__",
+        "utm_campaign_value": "__QUERY_utm_campaign__",
+        "utm_keyword_value": "__QUERY_utm_keyword__",
+        "utm_term_value": "__QUERY_utm_term__",
+        "utm_adgroup_value": "__QUERY_utm_adgroup__",
+        "gclid_value": "__QUERY_gclid__",
+        "page_url_value": "__PAGE_URL__"
+      },
+      "copy": {
+        "first_name": "First\r\n                                    Name",
+        "last_name": "Last\r\n                                    Name",
+        "email_address": "Email\r\n                                Address",
+        "phone_number": "Phone\r\n                                Number",
+        "education_level": "Education Level",
+        "i_agree_to_the": "I agree to\r\n                                    the\r\n                                    ",
+        "terms_and_conditions": "Terms\r\n                                            and Conditions",
+        "of_this_website": " of this\r\n                                    website.",
+        "submit": "Submit"
+      },
+      "options": {
+        "education_level": [
+          {
+            "attributes": {
+              "value": ""
+            },
+            "label": "Select Education Level"
+          },
+          {
+            "attributes": {
+              "value": "PostGraduate"
+            },
+            "label": "PostGraduate"
+          },
+          {
+            "attributes": {
+              "value": "Graduation"
+            },
+            "label": "Graduation"
+          },
+          {
+            "attributes": {
+              "value": "10th/12th/Diploma"
+            },
+            "label": "10th/12th/Diploma"
+          }
+        ]
+      }
+    },
+    "popup-form": {
+      "variant": "popup-form",
+      "fields": {
+        "csrf_token_value": "__CSRF__",
+        "popup_first_name_placeholder": "Enter your first name",
+        "popup_last_name_placeholder": "Enter your last name",
+        "popup_email_placeholder": "Enter your email address",
+        "popup_mobile_placeholder": "Enter your mobile number",
+        "university_value": "Amrita Vishwa Vidyapeetham",
+        "program_value": "MBA(General Management)",
+        "utm_source_value": "__QUERY_utm_source__",
+        "utm_medium_value": "__QUERY_utm_medium__",
+        "utm_content_value": "__QUERY_utm_content__",
+        "utm_id_value": "__QUERY_utm_id__",
+        "utm_campaign_value": "__QUERY_utm_campaign__",
+        "utm_keyword_value": "__QUERY_utm_keyword__",
+        "utm_term_value": "__QUERY_utm_term__",
+        "utm_adgroup_value": "__QUERY_utm_adgroup__",
+        "gclid_value": "__QUERY_gclid__",
+        "page_url_value": "__PAGE_URL__"
+      },
+      "copy": {
+        "first_name": "First Name",
+        "last_name": "Last Name",
+        "email_address": "Email Address",
+        "phone_number": "Phone Number",
+        "education_level": "Education Level",
+        "i_agree_to_the": "I agree to the ",
+        "terms_and_conditions": "Terms\r\n                                                and Conditions",
+        "of_this_website": " of this website.",
+        "submit_application": "Submit Application"
+      },
+      "options": {
+        "popup_education_level": [
+          {
+            "attributes": {
+              "value": ""
+            },
+            "label": "Select Education Level"
+          },
+          {
+            "attributes": {
+              "value": "PostGraduate"
+            },
+            "label": "PostGraduate"
+          },
+          {
+            "attributes": {
+              "value": "Graduation"
+            },
+            "label": "Graduation"
+          },
+          {
+            "attributes": {
+              "value": "10th/12th/Diploma"
+            },
+            "label": "10th/12th/Diploma"
+          }
+        ]
+      }
+    },
+    "bvF": {
+      "variant": "bvF",
+      "copy": {
+        "first_name": "First Name",
+        "last_name": "Last Name",
+        "email_address": "Email Address",
+        "phone_number": "Phone Number",
+        "education_level": "Education Level",
+        "i_agree_to_the": "I agree to the ",
+        "terms_and_conditions": "Terms and Conditions",
+        "of_this_website": " of this website.",
+        "check_if_i_qualify": "\r\n                            Check if I qualify\r\n                            ",
+        "this_iit_madras_certification_is_independently": "This IIT Madras Certification is independently offered\r\n                            by Jaro Education"
+      },
+      "fields": {
+        "bv_first_name_placeholder": "Enter Your first name",
+        "bv_last_name_placeholder": "Enter Your last name",
+        "bv_email_placeholder": "Email ID",
+        "bv_phone_placeholder": "Mobile Number"
+      },
+      "options": {
+        "education": [
+          {
+            "attributes": {
+              "value": ""
+            },
+            "label": "Select Education Level"
+          },
+          {
+            "attributes": {
+              "value": "PostGraduate"
+            },
+            "label": "PostGraduate"
+          },
+          {
+            "attributes": {
+              "value": "Graduation"
+            },
+            "label": "Graduation"
+          },
+          {
+            "attributes": {
+              "value": "10th/12th/Diploma"
+            },
+            "label": "10th/12th/Diploma"
+          }
+        ]
+      }
+    }
+  },
+  "otp": {
+    "otp-form": {
+      "variant": "otp-form",
+      "copy": {
+        "otp_verification": "\r\n                                    OTP Verification\r\n                                ",
+        "you_are_a_step_closer_to": "\r\n                                    You Are a Step Closer to Get The Program Details\r\n                                ",
+        "enter_otp": "Enter\r\n                                OTP",
+        "verify_otp": "\r\n                            Verify OTP\r\n                        "
+      },
+      "fields": {
+        "otp_placeholder": "Enter OTP"
+      }
+    },
+    "popup-otp-form": {
+      "variant": "popup-otp-form",
+      "copy": {
+        "otp_verification": "OTP Verification",
+        "you_are_a_step_closer_to": "You Are a Step Closer to Get The Program Details",
+        "enter_otp": "Enter OTP",
+        "verify_otp": "Verify\r\n                            OTP"
+      },
+      "fields": {
+        "popup_otp_placeholder": "Enter OTP"
+      }
+    }
+  }
+}

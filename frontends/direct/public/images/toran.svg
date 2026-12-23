@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="58" viewBox="0 0 96 58">
+  <!-- string -->
+  <path d="M0 4 Q48 22 96 4" fill="none" stroke="#c2600b" stroke-width="2"/>
+  <!-- mango leaf -->
+  <path d="M48 13 q-9 14 0 30 q9-16 0-30z" fill="#2f8f4e"/>
+  <path d="M48 15 v26" stroke="#1f6b39" stroke-width="1"/>
+  <!-- marigold strings -->
+  <g fill="#f59e0b"><circle cx="14" cy="10" r="5.5"/><circle cx="14" cy="20" r="5"/><circle cx="14" cy="29" r="4.5"/></g>
+  <g fill="#ef7f14"><circle cx="82" cy="10" r="5.5"/><circle cx="82" cy="20" r="5"/><circle cx="82" cy="29" r="4.5"/></g>
+  <circle cx="14" cy="36" r="3" fill="#d9480f"/>
+  <circle cx="82" cy="36" r="3" fill="#d9480f"/>
+  <circle cx="30" cy="15" r="4" fill="#ffb347"/>
+  <circle cx="66" cy="15" r="4" fill="#ffb347"/>
+</svg>
