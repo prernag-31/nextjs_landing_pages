@@ -1,0 +1,30 @@
+/* More specific than the original Tailwind image utilities; gradients are unchanged. */
+section.mba-native-hero {
+  background-image:
+    linear-gradient(320.1deg, rgba(255, 255, 255, 0.26) 28.94%, #000 99.96%),
+    var(--mba-hero-mobile);
+}
+@media (min-width: 768px) {
+  section.mba-native-hero {
+    background-image:
+      linear-gradient(270.1deg, rgba(255, 255, 255, 0.26) 28.94%, #000 99.96%),
+      var(--mba-hero-desktop);
+  }
+}
+
+.mba-session-error {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 10001;
+  padding: 16px;
+  border: 1px solid #b91c1c;
+  border-radius: 8px;
+  background: #fff;
+  color: #991b1b;
+}
+.mba-session-error button {
+  margin-left: 12px;
+  text-decoration: underline;
+}

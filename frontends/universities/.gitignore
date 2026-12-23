@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env*
+*.log
+# Generated from canonical Amrita source by scripts/prepare.mjs.
+/content/amrita/
+/public/amrita/
+/public/bvdu/site.css
+/public/bvdu/vendor/

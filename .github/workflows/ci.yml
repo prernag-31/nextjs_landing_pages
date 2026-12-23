@@ -1,0 +1,62 @@
+name: BVDU application checks
+on: [push, pull_request]
+permissions:
+  contents: read
+concurrency:
+  group: bvdu-checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: backend
+      - run: npm install --prefix .test-tools --ignore-scripts --no-audit --no-fund @electric-sql/pglite@0.3.14
+        working-directory: backend
+      - run: node scripts/build-postgres-schema.mjs && git diff --exit-code -- postgres/01_schema.sql
+        working-directory: backend
+      - run: npm test
+        working-directory: backend
+        env:
+          PGLITE_TEST_MODULE: ${{ github.workspace }}/backend/.test-tools/node_modules/@electric-sql/pglite/dist/index.js
+  postgres18:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18.3
+        env:
+          POSTGRES_PASSWORD: synthetic-ci-only-not-a-real-password
+        ports: [5432:5432]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: backend
+      - run: node --test tests/postgres.test.mjs tests/postgres-http.test.mjs
+        working-directory: backend
+        env:
+          TEST_POSTGRES_URL: postgresql://postgres:synthetic-ci-only-not-a-real-password@127.0.0.1:5432/postgres
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontends/universities/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: frontends/universities
+      - run: npm run test:tracking && npm run build
+        working-directory: frontends/universities

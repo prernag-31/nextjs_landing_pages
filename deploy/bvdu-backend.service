@@ -1,0 +1,23 @@
+[Unit]
+Description=BVDU OTP private PostgreSQL API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=bvdu
+Group=bvdu
+WorkingDirectory=/opt/bvdu/current/backend
+Environment=NODE_ENV=production
+EnvironmentFile=/etc/bvdu/backend.env
+ExecStart=/opt/node22/bin/node src/server.mjs
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=40
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target
